@@ -1,0 +1,5 @@
+padroes\strategy\strategy\MediaStrategy.class
+padroes\strategy\app\Main.class
+padroes\strategy\strategy\Geometrica.class
+padroes\strategy\strategy\Aritmetica.class
+padroes\strategy\model\Disciplina.class
